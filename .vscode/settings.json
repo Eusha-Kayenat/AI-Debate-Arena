@@ -1,0 +1,7 @@
+{
+  "files.readonlyInclude": {},
+  "files.readonlyExclude": {
+    "**/*": true
+  },
+  "files.readonlyFromPermissions": false
+}
